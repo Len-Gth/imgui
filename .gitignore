@@ -90,3 +90,11 @@ examples/example_sdl3_vulkan/example_sdl3_vulkan
 # Hazel things
 bin/
 bin-int/
+
+# Visual Studio files and folders
+.vs/
+**.sln
+**.slnx
+**.vcxproj
+**.vcxproj.filters
+**.vcxproj.user
